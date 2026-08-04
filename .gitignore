@@ -124,3 +124,15 @@ venv/
 
 # Environment
 .env
+
+
+*.keras
+*.h5
+*.pkl
+*.npz
+
+
+*.npz
+*.keras
+*.h5
+*.pkl
